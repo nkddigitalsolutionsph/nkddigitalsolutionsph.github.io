@@ -504,3 +504,14 @@ html[data-theme=dark] .lnk,html[data-theme=dark] .soc2 a{color:#AFC2FF!important
   .hero,.hero:after,.hero-home .hh-c:before,.hero .gx,.hh-h1 .gx,.gx{animation:none!important}
   .btn,.card,.lnk:after,.soc2 a:after{transition:none!important}
 }
+
+
+/* Founder profile metrics */
+.founder-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(.8rem,2vw,1.25rem);margin:1.45rem 0 1.2rem}
+.founder-stats>div{min-width:0;padding:clamp(1rem,2vw,1.35rem);border:1px solid color-mix(in srgb,var(--nkd-sand) 72%,transparent);border-radius:18px;background:linear-gradient(145deg,#D8E3FF88,#F8F1E488);display:flex;flex-direction:column;gap:.35rem}
+.founder-stats strong{font-family:"Inter Tight",Inter,system-ui,sans-serif;font-size:clamp(2.2rem,4vw,3.3rem);font-weight:850;line-height:1;color:var(--nkd-cobalt);letter-spacing:-.055em}
+.founder-stats span{font-size:.9rem;line-height:1.4;font-weight:650;color:var(--nkd-navy);overflow-wrap:anywhere}
+html[data-theme=dark] .founder-stats>div{background:linear-gradient(145deg,#1A2B58,#15234D);border-color:#35436A}
+html[data-theme=dark] .founder-stats strong{color:#AFC2FF}
+html[data-theme=dark] .founder-stats span{color:var(--nkd-cream)}
+@media(max-width:420px){.founder-stats{gap:.6rem}.founder-stats>div{padding:.85rem;border-radius:14px}.founder-stats span{font-size:.78rem}}
