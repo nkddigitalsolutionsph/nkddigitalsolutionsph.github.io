@@ -1,4 +1,4 @@
-/* NKD patch (load after site.css): replaces every orange accent with the logo green, plus the homepage "Explore NKD" section. */
+/* NKD patch (load after site.css): uses the approved cobalt and pale-sky accents, plus the homepage "Explore NKD" section. */
 :root,html[data-theme=dark]{--or:#19F0CF;--ac:#19F0CF}
 html[data-theme=light]{--or:#078573;--ac:#078573}
 .nv,.hero{--or:#19F0CF}:root{--gr:var(--or)}
@@ -411,7 +411,7 @@ html[data-theme=dark] .sec.alt .card{background:#111C44;color:var(--nkd-cream)}
 .hh-st:before{background:var(--nkd-sky-accent-light)}
 .hero .acts{justify-content:center;gap:.85rem;margin-top:1.8rem}
 .hero .dash{margin-top:clamp(2.2rem,5vw,3.8rem)}
-/* Buttons and interactive accents: cobalt first, orange as a restrained detail */
+/* Buttons and interactive accents: cobalt first, pale sky as a restrained highlight */
 .btn,.nv .btn,.ctab .btn,.mn .mn-c{
   min-height:50px;padding-inline:1.45rem;
   background:linear-gradient(115deg,#2457FF 0%,#3D6BFF 58%,#6E91FF 100%)!important;
