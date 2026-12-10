@@ -1,4 +1,4 @@
-/* NKD patch (load after site.css): replaces every orange accent with the logo green, plus the homepage "Explore NKD" section. */
+/* NKD patch (load after site.css): uses the approved cobalt and pale-sky accents, plus the homepage "Explore NKD" section. */
 :root,html[data-theme=dark]{--or:#19F0CF;--ac:#19F0CF}
 html[data-theme=light]{--or:#078573;--ac:#078573}
 .nv,.hero{--or:#19F0CF}:root{--gr:var(--or)}
@@ -303,7 +303,7 @@ html[data-theme=light] .sec:not(.nv) .btn.o{color:var(--nkd-navy)!important;bord
 
 
 /* =========================================================
-   NKD VISUAL SYSTEM — COBALT / NAVY / CREAM / PALE SKY / METALLIC ORANGE
+   NKD VISUAL SYSTEM — COBALT / NAVY / CREAM / PALE SKY / PALE SKY
    Presentation-only refinement. Existing copy and information stay intact.
    ========================================================= */
 :root{
@@ -312,10 +312,10 @@ html[data-theme=light] .sec:not(.nv) .btn.o{color:var(--nkd-navy)!important;bord
   --nkd-cream:#F8F1E4;
   --nkd-sky:#D8E3FF;
   --nkd-sand:#B7AD9E;
-  --nkd-metal-orange:#D99143;
-  --nkd-metal-orange-light:#F2B66F;
+  --nkd-sky-accent:#7897FF;
+  --nkd-sky-accent-light:#D8E3FF;
   --ac:var(--nkd-cobalt);
-  --or:var(--nkd-metal-orange);
+  --or:var(--nkd-sky-accent);
   --bg:var(--nkd-cream);
   --tx:var(--nkd-navy);
   --ln:var(--nkd-sand);
@@ -323,11 +323,11 @@ html[data-theme=light] .sec:not(.nv) .btn.o{color:var(--nkd-navy)!important;bord
 html[data-theme=light]{
   --bg:var(--nkd-cream);--tx:var(--nkd-navy);--sf:#FFFCF6;
   --mu:#5C6273;--ln:var(--nkd-sand);--ac:var(--nkd-cobalt);
-  --or:var(--nkd-metal-orange);
+  --or:var(--nkd-sky-accent);
 }
 html[data-theme=dark]{
   --bg:#0D1738;--tx:var(--nkd-cream);--sf:#15234D;
-  --mu:#C4CDE4;--ln:#35436A;--ac:#8EA8FF;--or:#F2B66F;
+  --mu:#C4CDE4;--ln:#35436A;--ac:#8EA8FF;--or:#D8E3FF;
 }
 /* Clear typographic hierarchy and predictable alignment */
 h1,.hh-h1{font-family:"Inter Tight",Inter,system-ui,sans-serif!important;font-weight:850!important;letter-spacing:-.055em!important;line-height:1.015!important;text-wrap:balance}
@@ -341,7 +341,7 @@ p,li{overflow-wrap:break-word}
 .wrap,.grid,.card,.hd,.tpw,.gw-cta{min-width:0}
 .hd{width:100%;max-width:56rem;margin:0 0 clamp(1.5rem,3vw,2.4rem);text-align:left}
 .hd h2{max-width:22ch;margin:0 0 .7rem}
-.hd h2:after{display:block;position:static;width:clamp(3.5rem,16%,6.5rem);height:4px;margin-top:.75rem;border-radius:9px;background:linear-gradient(90deg,var(--nkd-cobalt),var(--nkd-metal-orange-light));box-shadow:0 4px 16px #2457FF30}
+.hd h2:after{display:block;position:static;width:clamp(3.5rem,16%,6.5rem);height:4px;margin-top:.75rem;border-radius:9px;background:linear-gradient(90deg,var(--nkd-cobalt),var(--nkd-sky-accent-light));box-shadow:0 4px 16px #2457FF30}
 .hd .lead{max-width:66ch}
 .eb,.hh-l small,.nv .eb{color:var(--nkd-cobalt)!important}
 html[data-theme=dark] .eb,html[data-theme=dark] .hh-l small{color:#AFC2FF!important}
@@ -357,14 +357,14 @@ html[data-theme=dark] .sec.alt .card{background:#111C44;color:var(--nkd-cream)}
 .card .btn,.card .lnk{align-self:flex-start;margin-top:auto}
 .grid{align-items:stretch;gap:clamp(.9rem,1.7vw,1.4rem)}
 .num,.pill{background:linear-gradient(135deg,var(--nkd-cobalt),#6F91FF)!important;color:#fff!important}
-.fw b{background:linear-gradient(110deg,#2457FF,#D99143);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fw b{background:linear-gradient(110deg,#2457FF,#7897FF);-webkit-background-clip:text;background-clip:text;color:transparent}
 /* Main hero: confident headline with warm metallic highlight */
 .hero,.hero.nv{
   position:relative;isolation:isolate;overflow:hidden;
   background-color:var(--nkd-navy)!important;
   background-image:
     radial-gradient(ellipse at 14% 16%,#2457FF62 0%,transparent 42%),
-    radial-gradient(ellipse at 86% 20%,#D9914330 0%,transparent 34%),
+    radial-gradient(ellipse at 86% 20%,#7897FF30 0%,transparent 34%),
     radial-gradient(ellipse at 54% 100%,#527BFF25 0%,transparent 45%),
     linear-gradient(135deg,#111C44 0%,#17285D 56%,#101A40 100%)!important;
   background-size:150% 150%;
@@ -383,7 +383,7 @@ html[data-theme=dark] .sec.alt .card{background:#111C44;color:var(--nkd-cream)}
 .hero:after{
   width:clamp(20rem,48vw,42rem);height:clamp(20rem,48vw,42rem);
   right:-12rem;top:-16rem;border-radius:50%;
-  background:radial-gradient(circle,#D9914330 0%,#2457FF26 35%,transparent 70%);
+  background:radial-gradient(circle,#7897FF30 0%,#2457FF26 35%,transparent 70%);
   filter:blur(8px);
   animation:nkd-hero-orb 13s ease-in-out infinite alternate;
 }
@@ -392,26 +392,26 @@ html[data-theme=dark] .sec.alt .card{background:#111C44;color:var(--nkd-cream)}
 .hero-home .hh-c:before{
   content:"";position:absolute;z-index:-1;left:50%;top:45%;width:min(78vw,54rem);height:24rem;
   transform:translate(-50%,-50%);pointer-events:none;border-radius:50%;
-  background:radial-gradient(ellipse,#2457FF22 0%,#D9914310 38%,transparent 72%);
+  background:radial-gradient(ellipse,#2457FF22 0%,#7897FF10 38%,transparent 72%);
   filter:blur(22px);animation:nkd-headline-glow 9s ease-in-out infinite alternate;
 }
 @keyframes nkd-headline-glow{to{opacity:.55;transform:translate(-47%,-46%) scale(1.12)}}
 .hero h1,.hero .hh-h1{color:var(--nkd-cream)!important;text-shadow:0 5px 36px #2457FF55}
 .hero h1 .gx,.hero .gx,.gx{
-  background:linear-gradient(100deg,#F8F1E4 0%,#D8E3FF 25%,#7897FF 53%,#D99143 78%,#F2B66F 100%)!important;
+  background:linear-gradient(100deg,#F8F1E4 0%,#D8E3FF 25%,#7897FF 53%,#7897FF 78%,#D8E3FF 100%)!important;
   background-size:220% 100%;-webkit-background-clip:text!important;background-clip:text!important;color:transparent!important;
   animation:nkd-cobalt-shimmer 9s ease-in-out infinite alternate;
 }
-.hero .or,.or{color:var(--nkd-metal-orange-light)!important}
+.hero .or,.or{color:var(--nkd-sky-accent-light)!important}
 .hero .lead,.nv .lead{color:#E6EBFA!important;max-width:52rem;margin-inline:auto}
 .hh-top{gap:1.25rem 2rem;align-items:center;margin-bottom:clamp(2.2rem,7vw,5.3rem)}
 .hh-m{gap:clamp(.8rem,2vw,1.5rem)}
 .hh-m div{min-width:0}
 .hh-m b{overflow-wrap:anywhere}
-.hh-st:before{background:var(--nkd-metal-orange-light)}
+.hh-st:before{background:var(--nkd-sky-accent-light)}
 .hero .acts{justify-content:center;gap:.85rem;margin-top:1.8rem}
 .hero .dash{margin-top:clamp(2.2rem,5vw,3.8rem)}
-/* Buttons and interactive accents: cobalt first, orange as a restrained detail */
+/* Buttons and interactive accents: cobalt first, pale sky as a restrained highlight */
 .btn,.nv .btn,.ctab .btn,.mn .mn-c{
   min-height:50px;padding-inline:1.45rem;
   background:linear-gradient(115deg,#2457FF 0%,#3D6BFF 58%,#6E91FF 100%)!important;
@@ -426,9 +426,9 @@ html[data-theme=light] .sec:not(.nv) .btn.o{color:var(--nkd-navy)!important;bord
 .lnk,.soc2 a{color:var(--nkd-cobalt)!important;font-weight:700!important}
 html[data-theme=dark] .lnk,html[data-theme=dark] .soc2 a{color:#AFC2FF!important}
 .ann{background:var(--nkd-navy)!important;color:var(--nkd-cream)}
-.ann a{color:var(--nkd-metal-orange-light)!important}
+.ann a{color:var(--nkd-sky-accent-light)!important}
 .ft{background:var(--nkd-navy)!important;color:var(--nkd-cream)}
-.ft h4{color:var(--nkd-sky)!important}.ft a{color:#D8E3FF!important}.ft a:hover{color:var(--nkd-metal-orange-light)!important}
+.ft h4{color:var(--nkd-sky)!important}.ft a{color:#D8E3FF!important}.ft a:hover{color:var(--nkd-sky-accent-light)!important}
 /* Keep all section headings, card titles and content edges aligned */
 .sec .wrap>header,.sec .wrap>.hd{margin-inline:0}
 .sec .grid{width:100%}
