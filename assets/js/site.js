@@ -2,7 +2,7 @@
 window.NKD_FORM_ENDPOINT=window.NKD_FORM_ENDPOINT||"https://formsubmit.co/ajax/"+FE;window.NKD_NEWSLETTER_URL=window.NKD_NEWSLETTER_URL||"";
 /* theme */
 var T="light";try{T=localStorage.getItem("nkd-theme")||"dark"}catch(e){}
-function st(t){T=t;h.setAttribute("data-theme",t);$(".tg").forEach(function(b){b.textContent=b.classList.contains("tg-m")?"Switch to "+(t=="dark"?"light":"dark")+" mode":(t=="dark"?"Light":"Dark")});var m=d.querySelector("meta[name=theme-color]");if(m)m.content=t=="dark"?"#0f1c27":"#172B3A"}
+function st(t){T=t;h.setAttribute("data-theme",t);$(".tg").forEach(function(b){b.textContent=b.classList.contains("tg-m")?"Switch to "+(t=="dark"?"light":"dark")+" mode":(t=="dark"?"Light":"Dark")});var m=d.querySelector("meta[name=theme-color]");if(m)m.content=t=="dark"?"#111C44":"#F8F1E4"}
 st(T);$(".tg").forEach(function(b){b.addEventListener("click",function(){st(T=="dark"?"light":"dark");try{localStorage.setItem("nkd-theme",T)}catch(e){}})});
 /* mobile drawer */
 var mn=$("#mn")[0],mb=$("#mb")[0],mo=$(".mo")[0];function op(o){mn.classList.toggle("o",o);mo.classList.toggle("on",o);h.classList.toggle("mo-open",o);mb.setAttribute("aria-expanded",o)}
