@@ -515,3 +515,6 @@ html[data-theme=dark] .founder-stats>div{background:linear-gradient(145deg,#1A2B
 html[data-theme=dark] .founder-stats strong{color:#AFC2FF}
 html[data-theme=dark] .founder-stats span{color:var(--nkd-cream)}
 @media(max-width:420px){.founder-stats{gap:.6rem}.founder-stats>div{padding:.85rem;border-radius:14px}.founder-stats span{font-size:.78rem}}
+
+/* Founder portrait: preserve the full uploaded image without cropping */
+.founder-featured{width:100%;height:auto;max-height:34rem;object-fit:contain!important;object-position:center;background:linear-gradient(145deg,#111C44,#2457FF);border-radius:1.25rem;padding:.35rem}
