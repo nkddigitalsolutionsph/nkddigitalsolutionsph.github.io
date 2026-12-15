@@ -169,3 +169,28 @@ html[data-theme=light] .sec:not(.nv) .eb{color:#b8460a}
 .aio h3{margin-top:1rem}.aoe h3{margin-top:0}.ah{padding-left:1.2rem}.ah li{margin:.4rem 0}
 .ad{white-space:pre-wrap;padding:1rem;border:1px dashed var(--ln);border-radius:12px;background:color-mix(in srgb,var(--sf) 60%,var(--bg));line-height:1.65;font-size:.98rem}
 @media(max-width:1100px){.mn a{font-size:1.05rem}}
+
+
+/* Founder feature portrait: tall editorial crop, crisp source image, responsive sizing. */
+.ph{
+  display:block;
+  width:100%;
+  max-width:23rem;
+  aspect-ratio:4 / 5;
+  height:auto;
+  object-fit:cover;
+  object-position:center 14%;
+  border-radius:48% 48% 22px 22px / 22% 22% 22px 22px;
+  box-shadow:0 24px 60px #172b3a33;
+  justify-self:center;
+  image-rendering:auto;
+}
+@media (max-width:680px){
+  .ph{
+    width:min(100%,21rem);
+    max-width:21rem;
+    aspect-ratio:4 / 5;
+    object-position:center 12%;
+    margin-inline:auto;
+  }
+}
