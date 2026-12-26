@@ -34,8 +34,8 @@ html[data-theme=dark] .bar-r .tg{color:#EADBC8;border-color:#EADBC855}
 .btn.o,.nv .btn.o,.tk-p .btn.o{background:transparent!important;color:inherit!important;border:1px solid currentColor!important;box-shadow:none!important}
 html[data-theme=light] .sec:not(.nv) .btn.o{color:#2B1710!important}
 .acts{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center}
-.sec{padding:clamp(3.2rem,6vw,5.7rem) 0;background:var(--bg)}
-.sec.alt{background:#F7EFE5!important;color:#2B1710!important}
+.sec{padding:clamp(3.2rem,6vw,5.7rem) 0;background:linear-gradient(#EADBC8F3,#EADBC8F3),url('/assets/images/branding/nkd-cocoa-wallpaper.svg') center/cover fixed;background-color:var(--bg)}
+.sec.alt{background:linear-gradient(#F7EFE5F2,#F7EFE5F2),url('/assets/images/branding/nkd-cocoa-wallpaper.svg') center/cover fixed!important;color:#2B1710!important}
 html[data-theme=dark] .sec.alt{background:#382119!important;color:#F7EFE5!important}
 .card{display:flex;flex-direction:column;gap:.45rem;height:100%;min-width:0;padding:clamp(1.15rem,2vw,1.6rem);border:1px solid var(--ln);border-radius:19px;background:var(--sf);color:var(--tx);box-shadow:0 10px 28px #2B17100A;transition:transform .22s,border-color .22s,box-shadow .22s}
 .card:hover{transform:translateY(-3px);border-color:#19D3C5A0;box-shadow:0 18px 40px #2B17101A}
@@ -62,7 +62,7 @@ html[data-theme=dark] .sec.alt{background:#382119!important;color:#F7EFE5!import
 .gateway-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1rem}.gateway-card{min-height:245px}
 .gateway-card .card-index{font:700 .7rem "JetBrains Mono",monospace;color:#087F78;letter-spacing:.1em}
 .gateway-card .card-link{margin-top:auto;color:#087F78;font-weight:800;text-decoration:none}
-.two-col-feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}
+.two-col-feature{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.5rem,4vw,4rem);align-items:center}.two-col-feature .grid.g3{grid-template-columns:1fr;gap:.7rem}.two-col-feature .grid.g3 .card{padding:1rem}
 .standard-list{display:grid;grid-template-columns:1fr 1fr;gap:.75rem;padding:0;list-style:none}
 .standard-list li{padding:1rem;border:1px solid #EADBC83D;border-radius:14px;background:#FFFFFF0A;color:#F7EFE5}
 .standard-list strong{display:block;color:#19D3C5;margin-bottom:.25rem}
