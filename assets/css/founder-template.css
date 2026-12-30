@@ -164,3 +164,22 @@ html[data-theme=dark] .nkd-proof-label{color:#C2ADFF}
 @media(max-width:900px){.nkd-tool-grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
 @media(max-width:640px){.nkd-mv-grid{grid-template-columns:1fr}.nkd-tool-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.nkd-proof-links{align-items:stretch}.nkd-proof-links .btn{width:100%}.founder-stats>div{flex:1;min-width:0}.nkd-learning .nkd-tool{flex:1 1 100%}}
 @media(prefers-reduced-motion:reduce){.nkd-tool,.nkd-tool img,.btn:before{transition:none!important}}
+
+/* Consistent platform directory: clear brand marks, equal cards and readable labels. */
+.nkd-tool-grid .nkd-tool{min-height:116px;gap:.7rem;padding:1rem .7rem;background:var(--sf);border-color:color-mix(in srgb,#9A80F2 30%,var(--ln));}
+.nkd-tool-grid .nkd-tool img{width:36px;height:36px;filter:none;opacity:1;padding:3px;object-fit:contain;}
+.nkd-tool-grid .nkd-tool span{font-size:.8rem;font-weight:700;color:var(--tx);}
+.nkd-tool-grid .nkd-tool:hover{background:linear-gradient(150deg,color-mix(in srgb,#D9CCFF 35%,var(--sf)),var(--sf));border-color:#9A80F2;box-shadow:0 10px 24px #5636b82b;}
+.nkd-learning .nkd-tool{min-height:84px;background:var(--sf);border-color:color-mix(in srgb,#9A80F2 42%,var(--ln));}
+.nkd-learning .nkd-tool img{width:30px;height:30px;filter:none;opacity:1;}
+.nkd-learning .nkd-tool span{font-weight:700;color:var(--tx);}
+.card-link,.lnk,.gateway-card .card-link,.nkd-proof-links a{color:#6242C2!important;text-decoration-color:#9A80F2;text-underline-offset:.22em;}
+html[data-theme=dark] .card-link,html[data-theme=dark] .lnk,html[data-theme=dark] .gateway-card .card-link,html[data-theme=dark] .nkd-proof-links a{color:#D3C4FF!important;}
+.nkd-proof-links .btn{color:#fff!important;}
+.nkd-proof-links .btn.o{color:#E8DFFF!important;}
+.founder-stats>div{border-color:#9A80F2!important;}
+.founder-stats strong{color:#5636B8!important;}
+.nkd-mv-card{border-color:#9A80F2;background:linear-gradient(145deg,color-mix(in srgb,#D9CCFF 24%,var(--sf)),var(--sf));}
+.nkd-mv-card h3{color:var(--tx);}
+a:focus-visible,button:focus-visible{outline:3px solid #9A80F2!important;outline-offset:3px;}
+@media(max-width:640px){.nkd-tool-grid .nkd-tool{min-height:104px}.nkd-learning .nkd-tool{flex:1 1 100%;}}
