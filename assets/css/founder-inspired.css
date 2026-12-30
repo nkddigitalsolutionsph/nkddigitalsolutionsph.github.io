@@ -1013,3 +1013,40 @@ html[data-theme=dark] .nk-home .nk-app-list a:hover{border-color:#BBA5FF!importa
  .nk-home .nk-learning .nk-app-list a{min-height:64px}
 }
 @media(prefers-reduced-motion:reduce){.nk-home .nk-button,.nk-home .nk-app-list a{transition:none!important}}
+
+
+/* Extend the metallic-purple action language to inner pages and shared navigation. */
+body:not(.nk-home) .btn,body:not(.nk-home) .header-cta,body:not(.nk-home) .button,
+body:not(.nk-home) a.btn,body:not(.nk-home) button.btn{
+ color:#fff!important;
+ background:linear-gradient(135deg,#BBA5FF 0%,#8968E8 30%,#6241C5 70%,#392477 100%)!important;
+ border:1px solid #DCCBFF!important;border-radius:5px;
+ box-shadow:inset 0 1px 0 #ffffffa8,0 7px 20px #6241c53d!important;
+ text-shadow:0 1px 1px #26184f88;
+}
+body:not(.nk-home) .btn:hover,body:not(.nk-home) .header-cta:hover,
+body:not(.nk-home) .button:hover{
+ color:#fff!important;filter:brightness(1.08);transform:translateY(-2px);
+ box-shadow:inset 0 1px 0 #ffffffc9,0 11px 26px #6241c55c!important;
+}
+body:not(.nk-home) .btn.o,body:not(.nk-home) .btn.outline,
+body:not(.nk-home) .button-outline{
+ color:#5636B8!important;background:linear-gradient(145deg,#fff,#F1EBFF)!important;
+ border:1px solid #9B7BEA!important;
+}
+body:not(.nk-home) .lnk,body:not(.nk-home) .card-link,
+body:not(.nk-home) .feature-link,body:not(.nk-home) .gateway-card a,
+body:not(.nk-home) .card a:not(.btn){
+ color:#6543C4!important;text-decoration-color:#A88BFF;text-underline-offset:.22em;
+}
+html[data-theme=dark] body:not(.nk-home) .lnk,
+html[data-theme=dark] body:not(.nk-home) .card-link,
+html[data-theme=dark] body:not(.nk-home) .feature-link,
+html[data-theme=dark] body:not(.nk-home) .gateway-card a,
+html[data-theme=dark] body:not(.nk-home) .card a:not(.btn){color:#D3C4FF!important}
+body:not(.nk-home) .eb,body:not(.nk-home) .eyebrow,
+body:not(.nk-home) .card-index,body:not(.nk-home) .num{color:#7652D2!important}
+html[data-theme=dark] body:not(.nk-home) .eb,
+html[data-theme=dark] body:not(.nk-home) .eyebrow,
+html[data-theme=dark] body:not(.nk-home) .card-index,
+html[data-theme=dark] body:not(.nk-home) .num{color:#C9B8FF!important}
